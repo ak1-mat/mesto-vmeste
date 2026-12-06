@@ -1,0 +1,4 @@
+supabase/.env
+supabase/.temp/
+.env
+.DS_Store
